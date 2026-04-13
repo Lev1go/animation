@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        .box {
+        /* .box {
             background-color: blue;
             width: 100px;
             height: 100px;
@@ -14,19 +15,74 @@
             transition-property: height;
             transition-duration: 2s;
             transition-timing-function: linear;
-        }
+        }   
         .box:hover {
             background-color: lawngreen;
             height: 300px;
             width: 300px;
             border-radius: 500px;
+        } */
+        .btn-1 {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            transition-duration: 0.5s;
+        }
+
+        .btn-1:hover {
+            background-color: red;
+        }
+        .btn-2 {
+            background-color: brown;
+            padding: 10px 20px;
+            color: white;
+            transition-duration: 1s;
+        }
+        .btn-2:hover {
+            padding: 20px 30px;
+        }
+        .btn-3 {
+            color: white;
+            background-color: red;
+            padding: 10px 20px;
+            transition-duration: 2s;
+        }
+        .btn-3:hover {
+            padding: 20px 30px;
+            background-color: blueviolet;
+        }
+        .btn-4 {
+            color: white;
+            background-color: green;
+            padding: 10px 20px;
+            transition-duration: 2s;
+            transition-delay: 2s;
+        }
+        .btn-4:hover {
+            background-color: aqua;
+        }
+        .btn-5 {
+            color: white;
+            background-color: yellow;
+            padding: 10px 20px;
+            transition-duration: 3s;
+            transition: padding-right 0.5s, padding-left 0.8s, color 1s;
+        }
+        .btn-5:hover {
+            padding-right: 20px;
+            padding-left: 30px;
+            background-color: chocolate;
+            color: blue;
         }
     </style>
 </head>
+
 <body>
-    <main>
-        <div class="box">
-        </div>
-    </main>
+    <button class="btn-1">АРТЕМ</button>
+    <button class="btn-2">АРТЕМ</button>
+    <button class="btn-3">АРТЕМ</button>
+    <button class="btn-4">АРТЕМ</button>
+    <button class="btn-5">АРТЕМ</button>
 </body>
+
 </html>
